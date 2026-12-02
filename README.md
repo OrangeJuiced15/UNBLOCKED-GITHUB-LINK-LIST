@@ -9,11 +9,20 @@ Tested (working)
 To-Do-List:
 www.startpage.com
 
-chrome://chrome-urls
+chrome://chrome-urls (this one will prolly not work)
 
 chrome://crash (lol)
 
 www.runjs.app
 
-Not working (archive/takes you to a site you cant escape)
-www.szgames.com
+www.snapchat.com
+
+www.youtube.com
+
+www.google.com
+
+www.discord.com
+
+Not working
+
+www.szgames.com (sends you to gambling immediately)
