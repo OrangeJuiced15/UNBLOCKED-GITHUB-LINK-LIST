@@ -8,7 +8,9 @@ Tested (working)
 
 To-Do-List:
 www.startpage.com
-
+chrome://chrome-urls
+chrome://crash (lol)
+www.jsfiddle.net
 
 Not working (archive/takes you to a site you cant escape)
 www.szgames.com
